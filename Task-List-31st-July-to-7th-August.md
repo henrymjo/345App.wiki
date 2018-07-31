@@ -1,4 +1,5 @@
-- Replace Settings with another option / use of space
+- Replace Settings with another option / use of space -> Reminder time, Contrast/Colour Change, Clear All Tasks, 
+
 
 - Use core data (H)
 
