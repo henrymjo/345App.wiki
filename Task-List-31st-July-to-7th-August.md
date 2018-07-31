@@ -1,6 +1,6 @@
 - Replace Settings with another option / use of space
 
-- Use core data
+- Use core data (H)
 
 - Task page, full width for all buttons/labels
 - Possible redesign
