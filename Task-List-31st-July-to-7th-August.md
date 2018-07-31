@@ -11,5 +11,5 @@
 
 - Notification body and subtitle
 
-- Testing on device
-- Testing VoiceOver
+- Testing on device (H)
+- Testing VoiceOver (H)
