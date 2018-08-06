@@ -11,8 +11,8 @@
 - App Logo
 
 - Notification body and subtitle  (R)
-- Pop up when setting a reminder for too close  (R)
-- Task list shows date of task, in order of time. (R)
+- Pop up when setting a reminder for too close  (R)  DONE
+- Task list shows date of task, in order of time. (R)  DONE
 
 - Testing on device (H)
 - Testing VoiceOver (H)
