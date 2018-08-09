@@ -1,7 +1,7 @@
 * Task page, full width for all buttons. (R) 
    - New task/edit task page need to be designed more with a visually impaired person in mind. 
 * Notification body and subtitle, maybe get rid of them, or find something to fill them with (H)
-* Change back buttons  (R)
+* Change back buttons  (H)
 * Core data finished (COMPLETE)
 * change "Today" header  (R)
 * Report, paper work. 
