@@ -1,10 +1,10 @@
 * Task page, full width for all buttons. (R) 
    - New task/edit task page need to be designed more with a visually impaired person in mind. 
-* Notification body and subtitle, maybe get rid of them, or find something to fill them with
+* Notification body and subtitle, maybe get rid of them, or find something to fill them with (H)
 * Change back buttons  (R)
-* Core data finished
+* Core data finished (COMPLETE)
 * change "Today" header  (R)
 * Report, paper work. 
-* possibly find a way to have voice over working without a developers license.
+* possibly find a way to have voice over working without a developers license. (H)
 
-* Brainstorm/think of ways to cater more to a visually impaired audience than we already have. For the final release/post beta. 
+* Brainstorm/think of ways to cater more to a visually impaired audience than we already have. For the final release/post beta. (H)
