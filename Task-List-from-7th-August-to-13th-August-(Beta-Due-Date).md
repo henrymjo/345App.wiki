@@ -8,3 +8,7 @@
 * possibly find a way to have voice over working without a developers license. (H)
 
 * Brainstorm/think of ways to cater more to a visually impaired audience than we already have. For the final release/post beta. (H)
+
+New tasks:
+* Comment code
+* Implement tests
