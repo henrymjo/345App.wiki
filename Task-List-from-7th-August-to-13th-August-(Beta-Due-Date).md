@@ -13,3 +13,7 @@ New tasks:
 * Comment code
 * Implement tests
 * Make sure all storyboard elements have Accessibility Label and Hint. found under the Identity Inspector
+
+Future Tasks/Bugs:
+* Remove reminders/alerts for tasks that have been deleted.
+* Remove tasks that repeat only once and whose task date is in the past.
