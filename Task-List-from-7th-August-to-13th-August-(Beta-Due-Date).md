@@ -16,4 +16,5 @@ New tasks:
 
 Future Tasks/Bugs:
 * Remove reminders/alerts for tasks that have been deleted.
+    - This pairs with changing alert date when task date is edited
 * Remove tasks that repeat only once and whose task date is in the past.
