@@ -10,7 +10,7 @@
 * Brainstorm/think of ways to cater more to a visually impaired audience than we already have. For the final release/post beta. (H)
 
 New tasks:
-* Comment code
+* Comment code (ONLY TASK EDIT AND VIEW CONTROLLER TO BE COMMENTED)
 * Implement tests
 * Make sure all storyboard elements have Accessibility Label and Hint. found under the Identity Inspector
 
