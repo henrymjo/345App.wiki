@@ -12,3 +12,4 @@
 New tasks:
 * Comment code
 * Implement tests
+* Make sure all storyboard elements have Accessibility Label and Hint. found under the Identity Inspector
