@@ -3,7 +3,7 @@
 * Notification body and subtitle, maybe get rid of them, or find something to fill them with (COMPLETE)
 * Change back buttons  (COMPLETE)
 * Core data finished (COMPLETE)
-* change "Today" header  (R)
+* change "Today" header  (Complete)
 * Report, paper work. 
 * possibly find a way to have voice over working without a developers license. (H)
 
