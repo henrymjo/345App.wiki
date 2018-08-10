@@ -1,5 +1,5 @@
-* Task page, full width for all buttons. (R) 
-   - New task/edit task page need to be designed more with a visually impaired person in mind. 
+* Task page, full width for all buttons. (COMPLETE)
+   - New task/edit task page need to be designed more with a visually impaired person in mind. (COMPLETE FOR NOW. ON GOING)
 * Notification body and subtitle, maybe get rid of them, or find something to fill them with (COMPLETE)
 * Change back buttons  (COMPLETE)
 * Core data finished (COMPLETE)
