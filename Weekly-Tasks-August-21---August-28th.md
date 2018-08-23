@@ -1,5 +1,5 @@
 ## New Task Page
-* On the Time page, the big number label doesn't fit decimals. Tried changed the size the constraints keep it small.
+* On the Time page, the big number label doesn't fit decimals. Tried changing the size but the constraints keep it small.
    - Goes up in 0.5 increments now. Don't know how clear that is.
 * Constraints on all pages to support cross-device functionality
 * Have data collated onto New Task Page (have it print out a string to confirm the data on add task button push)
