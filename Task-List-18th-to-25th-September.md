@@ -1,3 +1,4 @@
+## Have each urgency also have a background pattern 
 ## Editing task working with core data (Henry)
 ## Accessibility Labels (Ryan)
 ## Changing urgency to 'a' 'b' 'c' & ordering by urgency (Henry)
